@@ -1,0 +1,99 @@
+body{
+    background-color: #B5D79B;
+
+}
+.cajon{
+    background-color: #FFE2E9;
+
+}
+.titulo{
+    display: grid;
+    text-align: center;
+}
+.imagenes2{
+    display: grid;
+    background-color: #B5D79B;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: auto;
+    
+
+}
+.ji{
+    width: 80%;
+}
+.jj{
+    width: 80%;
+}
+.jr{
+    width: 80%;
+}
+.hijo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+}
+.NATURALEZA{
+    display: grid;
+    text-align: center;
+    background-color: #DAE097;
+}
+.patrimonio{
+    display: grid;
+   background-color: #DAE;
+   text-align: center;
+}
+.MUSEOS{
+    display: grid;
+    text-align: center;
+    background-color: #E9ACC8;
+}
+@media(max-width: 600px)
+{
+    body{
+    background-color: #B5D79B;
+}
+    .cajon{
+        background-color: #FFE2E9;
+    
+    }
+    .titulo{
+        display: grid;
+        text-align: center;
+    }
+    .imagenes2{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        border: 1px solid palevioletred;
+        margin: auto;
+    
+    }
+    .ji{
+        width: 60%;
+    }
+    .jj{
+        width: 60%;
+    }
+    .jr{
+        width: 60%;
+    }
+    .hijo{
+        display: grid;
+        grid-template-columns: 1fr;
+        
+    }
+    .HISTORIA{
+        display: grid;
+        text-align: center;
+        background-color: #DAE097;
+    }
+    .fundacion{
+        display: grid;
+        background-color: #DAE;
+       text-align: center;
+    }
+    .palabra{
+        display: grid;
+        text-align: center;
+        background-color: #E9ACC8;
+    } 
+}

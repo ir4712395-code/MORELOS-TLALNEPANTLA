@@ -1,0 +1,147 @@
+body{
+    background-color: #CDDBF9;
+}
+.titulo{
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+.j1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: lightblue;
+    padding: 20px;
+    
+}
+.c1{
+    width: 150px;
+    height: auto;
+}
+.menu{
+    display: flex;
+    background-color: #FFEDEA;
+    gap:20px;
+    flex-direction:column;
+    
+}
+.limenu{
+    display: grid;
+    color: #50C878;
+    list-style: none;
+    text-align: center;
+    gap: 2px;
+   
+}
+.limenu a:hover{
+    display: grid;
+    color:#D1FAE5;
+}
+.papa2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30%;
+}
+.imagen1, .imagen2{
+    border: 1px solid #94B2ED;
+}
+.j2{
+    width: 80%;
+}
+.j3{
+    width: 80%;
+}
+.contenido{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.presentacion{
+    text-align: center;
+    background-color: #DAE097;
+}
+.ubicacion{
+    text-align: center;
+    background-color: #DAE;
+}
+.Frase{
+    text-align: center;
+    background-color: #E9ACC8;
+}
+.pie{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.logos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+@media(max-width: 400px)
+{
+    body{
+        background-color: #CDDBF9;
+    }
+    .titulo{
+        justify-content: center;
+        align-items: center;
+    }
+    .j1{
+        display: grid;
+        text-align: center;
+    }
+    .menu{
+        display: flex;
+        background-color: #FFEDEA;
+        gap:20px;
+        flex-direction:column;
+    }
+    .limenu{
+        display: grid;
+        color: #50C878;
+        list-style: none;
+        text-align: center;
+       
+    }
+    .limenu a:hover{
+        display: grid;
+        color:#D1FAE5;
+    }
+    .papa2{
+        display: grid;
+        grid-template-columns: 8dvh 8dvh;
+        gap: 50%;
+    }
+    .imagen1, .imagen2{
+        border: 1px solid #94B2ED;
+    }
+    .j2{
+        width: 100%;
+    }
+    .j3{
+        width: 100%;
+    }
+    .contenido{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .presentacion{
+        text-align: center;
+        background-color: #DAE097;
+    }
+    .ubicacion{
+        text-align: center;
+        background-color: #DAE;
+        
+    }
+    .frase{
+        text-align: center;
+        background-color: #E9ACC8;
+    }
+    .pie{
+        display: grid;
+        grid-template-columns: 8dvh;
+    }
+    .logos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+}
